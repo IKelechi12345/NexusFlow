@@ -1,0 +1,30 @@
+.topbar__name{width:280px;font:700 16px var(--font-head);border-color:transparent;background:transparent;margin-right:auto}
+.topbar__name:hover,.topbar__name:focus{border-color:var(--line);background:#fff}
+.workspace{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:16px;padding:16px}
+.canvas{border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;background:#F8FAFD;min-height:420px}
+.side{display:flex;flex-direction:column;gap:16px;min-height:0}
+.feed{flex:1;min-height:0;display:flex;flex-direction:column}
+.feed ul{list-style:none;margin:0;padding:0;overflow:auto}
+.feed li{padding:11px 16px;border-bottom:1px solid var(--line);display:grid;gap:2px}
+.feed li span{color:var(--ink-2);font-size:12px}
+.feed li:not(.empty){border-left:3px solid var(--warn)}
+.chart code{background:var(--brand-soft);padding:1px 5px;border-radius:4px}
+
+/* Palette */
+.palette{display:grid;gap:8px}
+.palette__item{display:grid;gap:2px;padding:10px 12px;border-radius:var(--r-md);background:#1A2750;border:1px solid var(--rail-line);border-left-width:4px;cursor:grab;color:#fff}
+.palette__item span{font-size:12px;color:var(--rail-mute)}
+.palette__item:hover{background:#223364}
+.palette__item--data{border-left-color:#5B83FF}.palette__item--math{border-left-color:#2CC3A3}.palette__item--action{border-left-color:#F2A63B}
+.rail__hint{font-size:12px;color:var(--rail-mute);margin-top:auto}
+
+/* Nodes */
+.nf-node{width:230px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:var(--r-md);box-shadow:var(--shadow);transition:box-shadow .2s,border-color .2s}
+.nf-node--math{border-left-color:var(--ok)}.nf-node--action{border-left-color:var(--warn)}
+.nf-node header{padding:9px 12px;font:700 14px var(--font-head);border-bottom:1px solid var(--line)}
+.nf-node__body{padding:10px 12px;display:grid;gap:8px}
+.nf-node.is-live{box-shadow:0 0 0 3px rgba(43,89,232,.25),var(--shadow);border-color:var(--brand)}
+.react-flow__handle{width:11px;height:11px;background:#fff;border:2px solid var(--brand)}
+.react-flow__edge-path{stroke:#8B97B3;stroke-width:2}
+.react-flow__edge.edge-live .react-flow__edge-path{stroke:var(--brand);stroke-width:3;filter:drop-shadow(0 0 5px rgba(43,89,232,.9))}
+@media (max-width:1100px){.workspace{grid-template-columns:1fr;overflow:auto}.canvas{height:520px}}

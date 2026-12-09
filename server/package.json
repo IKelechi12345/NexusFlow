@@ -1,0 +1,1 @@
+{"name":"nexusflow-server","version":"1.0.0","type":"module","scripts":{"dev":"node --watch src/index.js","start":"node src/index.js","simulate":"node scripts/simulate.js","burst":"node scripts/simulate.js burst"},"dependencies":{"cors":"^2.8.5","dotenv":"^16.4.5","express":"^4.19.2","mongoose":"^8.5.0","rxjs":"^7.8.2","ws":"^8.18.0"}}
